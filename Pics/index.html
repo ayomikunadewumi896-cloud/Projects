@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayomikun Adewumi Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="images/logo1.png" class="logo">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-text">
+            <p>UI/UX Designer</p>
+            <h1>Hi, I'm <span>Ayomikun</span><br> Adewumi From Nigeria</h1>
+        </div>
+        <!-- ____________about____________ -->
+    </div>
+</div>
+<div id="about">
+    <div class="container">
+      <div class="row">
+       <div class="about-col-1"> 
+       <img src="images/AyosPics.png">
+       </div>
+       <div class="about-col-2">
+           <h1 class="sub-title">About Me</h1>
+           <p>I'm Ayomikun Adewumi from Nigeria.
+             I base in River State Porthacout. 
+             I am currently a SSCE Graduate.
+              I am 15 years of age and I schooled in Firm Foundation International School.
+               For the moment , I am currently doing Website Development and Coding and also preparing to go to university to be a professional Chatered Accountant. </p>
+
+           <div class="tab-titles">
+            <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+            <p class="tab-links" onclick="opentab('experience')">Experience</p>
+            <p class="tab-links" onclick="opentab('education')">Education</p>
+        </div>
+        <div class="tab-contents active-tab" id="skills">
+            <ul>
+                <li><span>UI/UX</span><br>Designing Web/App interface</li>
+                <li><span>Web Development</span><br> Web App interfaces</li>
+                <li><span>App Development</span><br>Building Android/ios apps</li>
+            </ul>
+        </div>
+        <div class="tab-contents" id="experience">
+           <ul>
+               <li><span>UI/UX</span><br>Designing Web/App interface</li>
+               <li><span>Web Development</span><br>Web app Development</li>
+               <li><span>App Development</span><br>Building Android/ios apps</li>
+            </ul>
+        </div>
+        <div class="tab-contents" id="education">
+            <ul>
+                <li><span>2021</span><br>UI/UX JSS3/SS1 Class at Firm Foundation International School</li>
+                <li><span>2019 - 2021</span><br>Mainly JSS Classes</li>
+                <li><span>2017 - 2019</span><br>Primary4-Jss1</li>
+                <li><span>2016 - 2017</span><br>Primary3-Primary4</li>
+                <li><span>2016</span><br>UI/UX Primary2-Primary3</li>
+                <li><span>2014</span><br>Nursery</li>
+            </ul>
+        </div>
+      </div>
+    </div>
+</div>
+<!-- ----------services------------ -->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <h2>Web Design</h2>
+                <p>Our Services include: 
+                    We manage and analyze financial records,
+                    Prepare Financial Statements,
+                    Provide solutions for Businesses and Individuals,
+                    We identify potential areas of opportunity and risk.
+                </p>
+                <a href="#">learn more</a>
+            </div>
+            <div>
+                <h2>UI/UX Design</h2>
+                <p>
+                    Prepare Financial Statements,
+                    We manage and analyze financial records,
+                    Provide solutions for Businesses and Individuals,
+                    We identify potential areas of opportunity and risk.
+                </p>
+                <a href="#">learn more</a>
+            </div>
+            <div>
+                <h2>App Design</h2>
+                <p>
+                    Prepare Financial Statements,
+                    We manage and analyze financial records,
+                    Provide solutions for Businesses and Individuals,
+                    We identify potential areas of opportunity and risk. </p>
+                <a href="#">learn more</a>
+             </div>
+        </div>
+    </div>
+</div>
+<!------------portfolio------------->
+<div class="portfolio">
+    <div class="container">
+        <hi class=""sub-title>My Work </hi>
+        <div class="worklist">
+         <div class="work">
+            <img src="images/download.jpg">
+         </div>
+         <div class="work">
+            <img src="images/images.jpg">
+         </div>
+         <div class="work">
+            <img src="images/download (1).jpg">
+         </div>
+
+            
+         
+
+            
+
+         </div>   
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+<script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+</body>
+</html>
+</html>
